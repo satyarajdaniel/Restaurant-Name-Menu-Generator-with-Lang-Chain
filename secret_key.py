@@ -1,0 +1,1 @@
+langchain_openaikey = "<YOUR_OPENAI_API_KEY>"
